@@ -1,0 +1,64 @@
+:root{
+    --first-color: #154360;
+    --second-color: #33aade;
+}
+*{
+  box-sizing: border-box;
+}
+body {
+  direction: rtl;
+  text-align: right;
+  font-family: "Cairo", sans-serif; /* خط عربي جميل */
+}
+.navbar {
+  background-color: hsl(200, 100%, 98%);
+  color: #fff;
+  padding: 10px 0;
+  
+}
+
+/* .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+} */
+
+.logo h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.logo p {
+  margin: 0;
+  font-size: 14px;
+  color: #e0f7f4;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: var(--first-color);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links .nav-item .nav-link:hover,
+.nav-links .nav-item .nav-link.active , 
+.nav-links .nav-item .nav-link:focus{
+  text-decoration: none;
+  color: #216b99;
+}
+
+nav a img {
+    width: 180px;
+    height: 90px;
+    margin-left: 200px;
+}
